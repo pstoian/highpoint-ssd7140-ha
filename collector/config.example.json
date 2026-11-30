@@ -1,0 +1,17 @@
+{
+  "cli_path": "hptraidconf",
+  "username": "",
+  "password": "",
+  "cli_timeout": 20,
+  "poll_interval_seconds": 60,
+  "discovery_prefix": "homeassistant",
+  "mqtt_client_id": "highpoint_ssd7140_collector",
+  "mqtt_keepalive": 30,
+  "mqtt": {
+    "host": "HOME_ASSISTANT_MQTT_IP",
+    "port": 1883,
+    "username": "MQTT_USERNAME",
+    "password": "MQTT_PASSWORD"
+  },
+  "mqtt_discovery": true
+}

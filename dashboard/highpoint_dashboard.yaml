@@ -1,0 +1,479 @@
+type: vertical-stack
+cards:
+- type: markdown
+  content: '# HighPoint SSD7140
+
+    ### RAID10 · NVMe Storage Monitor'
+- type: grid
+  columns: 4
+  square: false
+  cards:
+  - type: gauge
+    entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_composite_temperature
+    name: SSD 1
+    min: 80
+    max: 185
+    severity:
+      green: 80
+      yellow: 140
+      red: 165
+  - type: gauge
+    entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_composite_temperature
+    name: SSD 2
+    min: 80
+    max: 185
+    severity:
+      green: 80
+      yellow: 140
+      red: 165
+  - type: gauge
+    entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_composite_temperature
+    name: SSD 3
+    min: 80
+    max: 185
+    severity:
+      green: 80
+      yellow: 140
+      red: 165
+  - type: gauge
+    entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_composite_temperature
+    name: SSD 4
+    min: 80
+    max: 185
+    severity:
+      green: 80
+      yellow: 140
+      red: 165
+  - type: gauge
+    entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_composite_temperature
+    name: SSD 5
+    min: 80
+    max: 185
+    severity:
+      green: 80
+      yellow: 140
+      red: 165
+  - type: gauge
+    entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_composite_temperature
+    name: SSD 6
+    min: 80
+    max: 185
+    severity:
+      green: 80
+      yellow: 140
+      red: 165
+  - type: gauge
+    entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_composite_temperature
+    name: SSD 7
+    min: 80
+    max: 185
+    severity:
+      green: 80
+      yellow: 140
+      red: 165
+  - type: gauge
+    entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_composite_temperature
+    name: SSD 8
+    min: 80
+    max: 185
+    severity:
+      green: 80
+      yellow: 140
+      red: 165
+- type: history-graph
+  title: NVMe Temperatures — 24 Hours
+  hours_to_show: 24
+  refresh_interval: 60
+  entities:
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_composite_temperature
+    name: SSD 1
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_composite_temperature
+    name: SSD 2
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_composite_temperature
+    name: SSD 3
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_composite_temperature
+    name: SSD 4
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_composite_temperature
+    name: SSD 5
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_composite_temperature
+    name: SSD 6
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_composite_temperature
+    name: SSD 7
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_composite_temperature
+    name: SSD 8
+- type: entities
+  title: SSD 1 — Detailed Monitoring
+  entities:
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_status
+    name: Drive Status
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_flag
+    name: Health Flag
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_composite_temperature
+    name: Composite Temperature
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_temperature_sensor_1
+    name: Temperature Sensor 1
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_temperature_sensor_2
+    name: Temperature Sensor 2
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_lifetime_used
+    name: Lifetime Used
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_available_spare
+    name: Available Spare
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_media_errors
+    name: Media Errors
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_error_log_entries
+    name: Error Log Entries
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_power_on_hours
+    name: Power On Hours
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_power_cycles
+    name: Power Cycles
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_unsafe_shutdowns
+    name: Unsafe Shutdowns
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_capacity
+    name: Capacity
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_model
+    name: Model
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_firmware
+    name: Firmware
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_serial
+    name: Serial Number
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_pcie_width
+    name: PCIe Width
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_controller_busy_time
+    name: Controller Busy Time
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_data_units_read
+    name: Data Units Read
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_data_units_written
+    name: Data Units Written
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_host_read_commands
+    name: Host Read Commands
+  - entity: sensor.highpoint_ssd7140_ssd_1_ssd_1_host_write_commands
+    name: Host Write Commands
+- type: entities
+  title: SSD 2 — Detailed Monitoring
+  entities:
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_status
+    name: Drive Status
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_flag
+    name: Health Flag
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_composite_temperature
+    name: Composite Temperature
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_temperature_sensor_1
+    name: Temperature Sensor 1
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_temperature_sensor_2
+    name: Temperature Sensor 2
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_lifetime_used
+    name: Lifetime Used
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_available_spare
+    name: Available Spare
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_media_errors
+    name: Media Errors
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_error_log_entries
+    name: Error Log Entries
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_power_on_hours
+    name: Power On Hours
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_power_cycles
+    name: Power Cycles
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_unsafe_shutdowns
+    name: Unsafe Shutdowns
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_capacity
+    name: Capacity
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_model
+    name: Model
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_firmware
+    name: Firmware
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_serial
+    name: Serial Number
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_pcie_width
+    name: PCIe Width
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_controller_busy_time
+    name: Controller Busy Time
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_data_units_read
+    name: Data Units Read
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_data_units_written
+    name: Data Units Written
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_host_read_commands
+    name: Host Read Commands
+  - entity: sensor.highpoint_ssd7140_ssd_2_ssd_2_host_write_commands
+    name: Host Write Commands
+- type: entities
+  title: SSD 3 — Detailed Monitoring
+  entities:
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_status
+    name: Drive Status
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_flag
+    name: Health Flag
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_composite_temperature
+    name: Composite Temperature
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_temperature_sensor_1
+    name: Temperature Sensor 1
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_temperature_sensor_2
+    name: Temperature Sensor 2
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_lifetime_used
+    name: Lifetime Used
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_available_spare
+    name: Available Spare
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_media_errors
+    name: Media Errors
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_error_log_entries
+    name: Error Log Entries
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_power_on_hours
+    name: Power On Hours
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_power_cycles
+    name: Power Cycles
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_unsafe_shutdowns
+    name: Unsafe Shutdowns
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_capacity
+    name: Capacity
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_model
+    name: Model
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_firmware
+    name: Firmware
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_serial
+    name: Serial Number
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_pcie_width
+    name: PCIe Width
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_controller_busy_time
+    name: Controller Busy Time
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_data_units_read
+    name: Data Units Read
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_data_units_written
+    name: Data Units Written
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_host_read_commands
+    name: Host Read Commands
+  - entity: sensor.highpoint_ssd7140_ssd_3_ssd_3_host_write_commands
+    name: Host Write Commands
+- type: entities
+  title: SSD 4 — Detailed Monitoring
+  entities:
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_status
+    name: Drive Status
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_flag
+    name: Health Flag
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_composite_temperature
+    name: Composite Temperature
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_temperature_sensor_1
+    name: Temperature Sensor 1
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_temperature_sensor_2
+    name: Temperature Sensor 2
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_lifetime_used
+    name: Lifetime Used
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_available_spare
+    name: Available Spare
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_media_errors
+    name: Media Errors
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_error_log_entries
+    name: Error Log Entries
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_power_on_hours
+    name: Power On Hours
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_power_cycles
+    name: Power Cycles
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_unsafe_shutdowns
+    name: Unsafe Shutdowns
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_capacity
+    name: Capacity
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_model
+    name: Model
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_firmware
+    name: Firmware
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_serial
+    name: Serial Number
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_pcie_width
+    name: PCIe Width
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_controller_busy_time
+    name: Controller Busy Time
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_data_units_read
+    name: Data Units Read
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_data_units_written
+    name: Data Units Written
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_host_read_commands
+    name: Host Read Commands
+  - entity: sensor.highpoint_ssd7140_ssd_4_ssd_4_host_write_commands
+    name: Host Write Commands
+- type: entities
+  title: SSD 5 — Detailed Monitoring
+  entities:
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_status
+    name: Drive Status
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_flag
+    name: Health Flag
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_composite_temperature
+    name: Composite Temperature
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_temperature_sensor_1
+    name: Temperature Sensor 1
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_temperature_sensor_2
+    name: Temperature Sensor 2
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_lifetime_used
+    name: Lifetime Used
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_available_spare
+    name: Available Spare
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_media_errors
+    name: Media Errors
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_error_log_entries
+    name: Error Log Entries
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_power_on_hours
+    name: Power On Hours
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_power_cycles
+    name: Power Cycles
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_unsafe_shutdowns
+    name: Unsafe Shutdowns
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_capacity
+    name: Capacity
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_model
+    name: Model
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_firmware
+    name: Firmware
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_serial
+    name: Serial Number
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_pcie_width
+    name: PCIe Width
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_controller_busy_time
+    name: Controller Busy Time
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_data_units_read
+    name: Data Units Read
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_data_units_written
+    name: Data Units Written
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_host_read_commands
+    name: Host Read Commands
+  - entity: sensor.highpoint_ssd7140_ssd_5_ssd_5_host_write_commands
+    name: Host Write Commands
+- type: entities
+  title: SSD 6 — Detailed Monitoring
+  entities:
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_status
+    name: Drive Status
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_flag
+    name: Health Flag
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_composite_temperature
+    name: Composite Temperature
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_temperature_sensor_1
+    name: Temperature Sensor 1
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_temperature_sensor_2
+    name: Temperature Sensor 2
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_lifetime_used
+    name: Lifetime Used
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_available_spare
+    name: Available Spare
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_media_errors
+    name: Media Errors
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_error_log_entries
+    name: Error Log Entries
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_power_on_hours
+    name: Power On Hours
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_power_cycles
+    name: Power Cycles
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_unsafe_shutdowns
+    name: Unsafe Shutdowns
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_capacity
+    name: Capacity
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_model
+    name: Model
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_firmware
+    name: Firmware
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_serial
+    name: Serial Number
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_pcie_width
+    name: PCIe Width
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_controller_busy_time
+    name: Controller Busy Time
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_data_units_read
+    name: Data Units Read
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_data_units_written
+    name: Data Units Written
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_host_read_commands
+    name: Host Read Commands
+  - entity: sensor.highpoint_ssd7140_ssd_6_ssd_6_host_write_commands
+    name: Host Write Commands
+- type: entities
+  title: SSD 7 — Detailed Monitoring
+  entities:
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_status
+    name: Drive Status
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_flag
+    name: Health Flag
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_composite_temperature
+    name: Composite Temperature
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_temperature_sensor_1
+    name: Temperature Sensor 1
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_temperature_sensor_2
+    name: Temperature Sensor 2
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_lifetime_used
+    name: Lifetime Used
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_available_spare
+    name: Available Spare
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_media_errors
+    name: Media Errors
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_error_log_entries
+    name: Error Log Entries
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_power_on_hours
+    name: Power On Hours
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_power_cycles
+    name: Power Cycles
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_unsafe_shutdowns
+    name: Unsafe Shutdowns
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_capacity
+    name: Capacity
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_model
+    name: Model
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_firmware
+    name: Firmware
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_serial
+    name: Serial Number
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_pcie_width
+    name: PCIe Width
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_controller_busy_time
+    name: Controller Busy Time
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_data_units_read
+    name: Data Units Read
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_data_units_written
+    name: Data Units Written
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_host_read_commands
+    name: Host Read Commands
+  - entity: sensor.highpoint_ssd7140_ssd_7_ssd_7_host_write_commands
+    name: Host Write Commands
+- type: entities
+  title: SSD 8 — Detailed Monitoring
+  entities:
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_status
+    name: Drive Status
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_flag
+    name: Health Flag
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_composite_temperature
+    name: Composite Temperature
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_temperature_sensor_1
+    name: Temperature Sensor 1
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_temperature_sensor_2
+    name: Temperature Sensor 2
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_lifetime_used
+    name: Lifetime Used
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_available_spare
+    name: Available Spare
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_media_errors
+    name: Media Errors
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_error_log_entries
+    name: Error Log Entries
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_power_on_hours
+    name: Power On Hours
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_power_cycles
+    name: Power Cycles
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_unsafe_shutdowns
+    name: Unsafe Shutdowns
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_capacity
+    name: Capacity
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_model
+    name: Model
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_firmware
+    name: Firmware
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_serial
+    name: Serial Number
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_pcie_width
+    name: PCIe Width
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_controller_busy_time
+    name: Controller Busy Time
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_data_units_read
+    name: Data Units Read
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_data_units_written
+    name: Data Units Written
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_host_read_commands
+    name: Host Read Commands
+  - entity: sensor.highpoint_ssd7140_ssd_8_ssd_8_host_write_commands
+    name: Host Write Commands

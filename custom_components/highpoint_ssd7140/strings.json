@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "HighPoint SSD7140",
+        "description": "Collector MQTT topic prefix",
+        "data": {
+          "topic": "MQTT topic prefix"
+        }
+      }
+    }
+  }
+}

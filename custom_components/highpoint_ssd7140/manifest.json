@@ -1,0 +1,13 @@
+{
+  "domain": "highpoint_ssd7140",
+  "name": "HighPoint SSD7140",
+  "version": "0.1.0",
+  "documentation": "https://github.com/yourusername/highpoint-ssd7140-ha",
+  "dependencies": [
+    "mqtt"
+  ],
+  "codeowners": [],
+  "requirements": [],
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/yourusername/highpoint-ssd7140-ha/issues"
+}
