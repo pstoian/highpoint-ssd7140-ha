@@ -1,4 +1,4 @@
-{
+﻿{
   "config": {
     "step": {
       "user": {
@@ -8,6 +8,9 @@
           "topic": "MQTT topic prefix"
         }
       }
+    },
+    "error": {
+      "required": "Please enter an MQTT topic prefix."
     }
   }
 }

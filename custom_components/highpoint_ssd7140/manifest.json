@@ -1,13 +1,16 @@
 {
   "domain": "highpoint_ssd7140",
   "name": "HighPoint SSD7140",
-  "version": "0.1.0",
-  "documentation": "https://github.com/yourusername/highpoint-ssd7140-ha",
+  "version": "0.1.1",
+  "documentation": "https://github.com/pstoian/highpoint-ssd7140-ha",
   "dependencies": [
     "mqtt"
   ],
-  "codeowners": [],
+  "codeowners": [
+    "@pstoian"
+  ],
   "requirements": [],
   "iot_class": "local_push",
-  "issue_tracker": "https://github.com/yourusername/highpoint-ssd7140-ha/issues"
+  "config_flow": true,
+  "issue_tracker": "https://github.com/pstoian/highpoint-ssd7140-ha/issues"
 }

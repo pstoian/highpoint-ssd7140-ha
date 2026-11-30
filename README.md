@@ -1,27 +1,81 @@
 # HighPoint SSD7140 for Home Assistant
 
-Monitoring-only companion package for HighPoint SSD7140 NVMe RAID. The Windows collector polls the HighPoint CLI and publishes MQTT. The custom Home Assistant integration consumes the topics and creates native entities.
+A monitoring-only package for the HighPoint SSD7140 NVMe RAID controller.
 
-**Safety:** no RAID creation, deletion, rebuild, initialization, or modification commands. Do not commit collector/config.json. Credentials are plaintext and may briefly appear in the CLI process command line.
+The Windows collector polls the HighPoint CLI and publishes controller, array, and drive information to MQTT. Home Assistant can consume that information using either MQTT Discovery or the optional native HACS integration.
+
+**Safety:** This package is read-only. It does not issue RAID creation, deletion, rebuild, initialization, or modification commands. Do not commit `collector/config.json`. Credentials are stored in plaintext in that file and may briefly appear in the CLI process command line.
 
 ## Architecture
-Windows HighPoint CLI → Collector → MQTT broker → HACS integration → Home Assistant entities
 
-## Collector setup (tested prototype path)
-1. Copy `collector/config.example.json` to `collector/config.json` and fill CLI and MQTT credentials.
-2. From the collector directory run `py -m pip install -r requirements.txt`.
-3. Test once: `py highpoint_collector.py --once`.
-4. Start polling: `py highpoint_collector.py`.
+Windows HighPoint CLI -> Python Collector -> MQTT broker -> Home Assistant
 
-`mqtt_discovery: true` preserves the original prototype behavior (HA MQTT discovery).
+## Two operating modes
 
-## Native HACS integration mode (experimental scaffold)
-Set `mqtt_discovery` to `false` in the collector config. In Home Assistant, add **HighPoint SSD7140** via Settings → Devices & services → Add integration, and set the MQTT topic prefix to `highpoint_ssd7140`. The integration subscribes to `/summary`, `/drive/+/state`, and `/availability`.
+Choose one mode. Do not enable both simultaneously, because that can create duplicate entities.
 
-Do not run both discovery and native integration modes at the same time; that can create duplicate sensors. The native integration scaffold is not yet field-tested. Test in a backup/test instance before replacing the current setup.
+### Mode 1: MQTT Discovery (tested prototype)
 
-## HACS
-This repo is a HACS custom repository (not in the HACS default catalog). Add the GitHub repository URL in HACS → Integrations → Custom repositories, category **Integration**.
+This is the original working setup.
+
+1. Copy `collector/config.example.json` to `collector/config.json`.
+2. Configure the HighPoint CLI and MQTT connection details.
+3. Leave `"mqtt_discovery": true`.
+4. Change into the collector directory: `cd collector`.
+5. Install dependencies:
+
+   `py -m pip install -r requirements.txt`
+
+6. Test a single collection:
+
+   `py highpoint_collector.py --once`
+
+7. Start continuous polling:
+
+   `py highpoint_collector.py`
+
+The collector publishes MQTT Discovery configuration and sensor data directly to Home Assistant.
+
+### Mode 2: Native HACS integration (experimental)
+
+This mode lets the custom integration create native Home Assistant entities.
+
+1. Open a PowerShell terminal in the repository's `collector` directory.
+2. Set `"mqtt_discovery": false` in `config.json`.
+3. Start the collector.
+4. In Home Assistant, go to **Settings -> Devices & services -> Add integration**.
+5. Search for **HighPoint SSD7140**.
+6. Enter the MQTT topic prefix:
+
+   `highpoint_ssd7140`
+
+The integration subscribes to these MQTT topics:
+
+- `highpoint_ssd7140/summary`
+- `highpoint_ssd7140/drive/+/state`
+- `highpoint_ssd7140/availability`
+
+The collector must remain running for the integration to receive updated data.
+
+**Important:** The native integration is an experimental scaffold and has not yet been field-tested. Test it in a backup or test Home Assistant instance before replacing a working installation.
+
+## HACS installation
+
+This repository is a custom HACS repository and is not currently part of the HACS default catalog.
+
+1. Open HACS.
+2. Open Integrations.
+3. Open the menu and select Custom repositories.
+4. Add this repository URL:
+
+   `https://github.com/pstoian/highpoint-ssd7140-ha`
+
+5. Select **Integration** as the category.
 
 ## Scope
-Initial target controller SSD7140, eight NVMe drive ports `1/E1/1` through `1/E1/8`.
+
+Initial target:
+
+- HighPoint SSD7140 RAID controller
+- Eight NVMe drive ports: `1/E1/1` through `1/E1/8`
+- Monitoring and reporting only
