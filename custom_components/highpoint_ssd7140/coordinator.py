@@ -1,4 +1,3 @@
-
 import json
 import logging
 
@@ -20,6 +19,7 @@ class HighPointCoordinator(DataUpdateCoordinator):
         )
 
         self.root_topic = root_topic.rstrip("/")
+        self.controller_device_id: str | None = None
         self.data = {
             "summary": {},
             "drives": {},
@@ -105,7 +105,7 @@ class HighPointCoordinator(DataUpdateCoordinator):
             else:
                 return
 
-            self.async_set_updated_data(self.data)
+            self.hass.add_job(self.async_set_updated_data, self.data)
 
         except (ValueError, UnicodeDecodeError) as err:
             _LOGGER.warning(

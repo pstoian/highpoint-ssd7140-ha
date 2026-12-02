@@ -234,7 +234,7 @@ class HighPointSensor(CoordinatorEntity, SensorEntity):
             "name": f"HighPoint SSD7140 SSD {self.drive_slug.split('_')[-1]}",
             "manufacturer": "HighPoint",
             "model": "SSD7140 NVMe Drive",
-            "via_device": (DOMAIN, "controller"),
+            "via_device_id": self.coordinator.controller_device_id,
         }
 
 
@@ -276,5 +276,5 @@ class HighPointArraySensor(CoordinatorEntity, SensorEntity):
             "name": "HighPoint SSD7140 RAID Array",
             "manufacturer": "HighPoint",
             "model": "RAID Array",
-            "via_device": (DOMAIN, "controller"),
+            "via_device_id": self.coordinator.controller_device_id,
         }

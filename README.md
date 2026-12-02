@@ -6,6 +6,15 @@ The Windows collector polls the HighPoint CLI and publishes controller, array, a
 
 **Safety:** This package is read-only. It does not issue RAID creation, deletion, rebuild, initialization, or modification commands. Do not commit `collector/config.json`. Credentials are stored in plaintext in that file and may briefly appear in the CLI process command line.
 
+## Release notes
+
+### 0.1.2
+
+- Fix drive identifier matching for native integration entities.
+- Use the Home Assistant controller device ID for parent-device relationships.
+- Schedule MQTT coordinator updates safely on the Home Assistant event loop.
+- Validate native integration entities and live SSD data in a separate test instance.
+
 ## Architecture
 
 Windows HighPoint CLI -> Python Collector -> MQTT broker -> Home Assistant
@@ -36,7 +45,7 @@ This is the original working setup.
 
 The collector publishes MQTT Discovery configuration and sensor data directly to Home Assistant.
 
-### Mode 2: Native HACS integration (experimental)
+### Mode 2: Native HACS integration (tested in a test environment)
 
 This mode lets the custom integration create native Home Assistant entities.
 
@@ -57,7 +66,7 @@ The integration subscribes to these MQTT topics:
 
 The collector must remain running for the integration to receive updated data.
 
-**Important:** The native integration is an experimental scaffold and has not yet been field-tested. Test it in a backup or test Home Assistant instance before replacing a working installation.
+**Test status:** The native integration has been validated in a separate test Home Assistant instance with 10 devices, 204 entities, and live SSD data. This is test-environment validation, not a claim of broad production or hardware compatibility. Test in a backup or test instance before replacing a working installation.
 
 ## HACS installation
 

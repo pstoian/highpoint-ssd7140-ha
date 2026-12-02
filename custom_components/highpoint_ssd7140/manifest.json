@@ -1,7 +1,7 @@
 {
   "domain": "highpoint_ssd7140",
   "name": "HighPoint SSD7140",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "documentation": "https://github.com/pstoian/highpoint-ssd7140-ha",
   "dependencies": [
     "mqtt"

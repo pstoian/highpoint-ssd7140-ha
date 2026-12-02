@@ -64,5 +64,5 @@ class CriticalWarning(CoordinatorEntity, BinarySensorEntity):
             "name": f"HighPoint SSD7140 SSD {self.slug.split('_')[-1]}",
             "manufacturer": "HighPoint",
             "model": "SSD7140 NVMe Drive",
-            "via_device": (DOMAIN, "controller"),
+            "via_device_id": self.coordinator.controller_device_id,
         }

@@ -32,13 +32,14 @@ async def async_setup_entry(
 
         # Register the controller as the parent device.
         device_registry = dr.async_get(hass)
-        device_registry.async_get_or_create(
+        controller = device_registry.async_get_or_create(
             config_entry_id=entry.entry_id,
             identifiers={(DOMAIN, "controller")},
             manufacturer="HighPoint",
             model="SSD7140",
             name="HighPoint SSD7140",
         )
+        coordinator.controller_device_id = controller.id
 
         await hass.config_entries.async_forward_entry_setups(
             entry,
